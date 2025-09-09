@@ -1,0 +1,20 @@
+# Azure Bicep
+*.zip
+*.parameters.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Deployment artifacts
+deployment-output.json
